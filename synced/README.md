@@ -1,10 +1,10 @@
 # synced/ — DO NOT EDIT
 
 Everything in this directory is **generated output pushed from the private
-`Orbitope/parlance` repository**. Edits made here will be overwritten by the
+`Orbitope/parlance-core` repository**. Edits made here will be overwritten by the
 next sync and are lost. Fix the source instead:
 
-| File here | Source in `Orbitope/parlance` |
+| File here | Source in `Orbitope/parlance-core` |
 |---|---|
 | `editor-guide.md` | `tooling/EDITOR_GUIDE.md` |
 | `cookbook.md` | `tooling/COOKBOOK.md` |

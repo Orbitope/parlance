@@ -1,6 +1,6 @@
 // Recapture the editor screenshots in assets/images/ against the live editor.
 //
-// Prereqs (from the private Orbitope/parlance repo):
+// Prereqs (from the private Orbitope/parlance-core repo):
 //   cd editor && PARLANCE_ROOT=$PWD/../examples/mistfall-inn npm run dev
 // then, from this repo (playwright is NOT a dependency here — install ad hoc):
 //   npx -y playwright@latest install chromium

@@ -12,12 +12,12 @@ downloaded, and notes describing what changed. Just want the current build?
 
 <!-- id must not collide with a heading slug: `# Releases` is auto-assigned
      id="releases" by the anchor plugin, and querySelector would match it. -->
-<div id="release-list" data-releases-repo="Orbitope/parlance-releases">
+<div id="release-list" data-releases-repo="Orbitope/parlance">
   <p class="releases-status">Loading releases…</p>
 </div>
 
 <noscript>
-  <p><a class="btn btn-primary" href="https://github.com/Orbitope/parlance-releases/releases">View all releases on GitHub →</a></p>
+  <p><a class="btn btn-primary" href="https://github.com/Orbitope/parlance/releases">View all releases on GitHub →</a></p>
 </noscript>
 
 <p class="releases-subscribe">Prefer to subscribe? <a href="/feed.xml">Follow the release feed (RSS)</a> to get new versions in your reader.</p>

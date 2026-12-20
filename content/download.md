@@ -8,12 +8,12 @@ description: Download Parlance for macOS, Windows, or Linux — free for hobby p
 **Parlance is available now.** Free for hobby projects and commercial games
 alike — no account, no email, no license key.
 
-<div id="release-list" data-releases-repo="Orbitope/parlance-releases" data-releases-limit="1">
+<div id="release-list" data-releases-repo="Orbitope/parlance" data-releases-limit="1">
   <p class="releases-status">Loading the latest release…</p>
 </div>
 
 <noscript>
-  <p><a class="btn btn-primary" href="https://github.com/Orbitope/parlance-releases/releases/latest">Get the latest release →</a></p>
+  <p><a class="btn btn-primary" href="https://github.com/Orbitope/parlance/releases/latest">Get the latest release →</a></p>
 </noscript>
 
 Every file ships with a **SHA-256 checksum** beside it. [All releases →](/releases/)

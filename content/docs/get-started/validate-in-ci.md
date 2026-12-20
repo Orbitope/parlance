@@ -84,7 +84,7 @@ jobs:
 action, pinned to a release tag so the check matches that release exactly:
 
 ```yaml
-      - uses: Orbitope/parlance-releases/validate@vX.Y.Z
+      - uses: Orbitope/parlance/validate@vX.Y.Z
         with:
           project-dir: .
           strict: "true"

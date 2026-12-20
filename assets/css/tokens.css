@@ -2,7 +2,7 @@
  * Parlance design tokens — VERBATIM COPY of the app's token file.
  *
  * Source of truth: editor/client/src/styles/tokens.css in the private
- * Orbitope/parlance repo. When the app's tokens change, re-copy the :root
+ * Orbitope/parlance-core repo. When the app's tokens change, re-copy the :root
  * block below by hand; do not fork values here. Site-specific styling
  * belongs in site.css, never in this file.
  */

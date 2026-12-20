@@ -172,7 +172,7 @@ function syncedFooterHtml(manifest) {
   if (!manifest) return "";
   const short = (manifest.sourceSha || "").slice(0, 7);
   const when = (manifest.syncedAt || "").slice(0, 10);
-  return `<div class="synced-footer">Generated from <code>${manifest.sourceRepo}</code>${short ? ` @ <code>${short}</code>` : ""}${when ? ` on ${when}` : ""} — <a href="https://github.com/Orbitope/parlance-docs#readme">do not edit on this site</a>.</div>`;
+  return `<div class="synced-footer">Generated from <code>${manifest.sourceRepo}</code>${short ? ` @ <code>${short}</code>` : ""}${when ? ` on ${when}` : ""} — <a href="https://github.com/Orbitope/parlance#readme">do not edit on this site</a>.</div>`;
 }
 
 function fillTemplate(tpl, vars) {

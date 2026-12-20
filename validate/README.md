@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Orbitope/parlance-releases/validate@vX.Y.Z
+      - uses: Orbitope/parlance/validate@vX.Y.Z
         with:
           project-dir: .
           strict: "true"

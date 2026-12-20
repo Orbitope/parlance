@@ -93,7 +93,7 @@ review workflow. See [git-native workflow](/docs/concepts/git-native/).
 
 ## Something's broken. Where do I report it?
 
-[GitHub issues](https://github.com/Orbitope/parlance-releases/issues/new/choose),
+[GitHub issues](https://github.com/Orbitope/parlance/issues/new/choose),
 with the version and steps — the form asks for what's needed. Parlance has no
 telemetry and no crash reporter, so a bug nobody files is a bug nobody knows
 about. Anything you can't say in public (licensing, security, a repro that would

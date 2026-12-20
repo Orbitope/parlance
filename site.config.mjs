@@ -14,7 +14,7 @@ export default {
 
   // Repository name, used only to derive the default project-pages URL and the
   // local preview prefix. Ignored when customDomain is set.
-  repoName: "parlance-releases",
+  repoName: "parlance",
   // The org site (orbitope.github.io) has the custom domain orbitope.com, so
   // project sites are served beneath it as orbitope.com/<repo>/.
   orgPagesHost: "orbitope.com",
@@ -57,7 +57,7 @@ export default {
   // feed. Must match data-releases-repo in content/releases.md so the on-page
   // list and feed.xml describe the same releases. feedLimit caps how many
   // releases the feed carries (the on-page list uses data-releases-limit).
-  releasesRepo: "Orbitope/parlance-releases",
+  releasesRepo: "Orbitope/parlance",
   feedLimit: 20,
 
   // Docs sidebar groups. Every href must correspond to a page in `pages`.
@@ -121,7 +121,7 @@ export default {
 
   // Every page on the site. `src` is repo-relative; `out` is _site-relative.
   // `template`: "shell" (default) or "home". `synced: true` marks pages whose
-  // markdown is pushed from the private Orbitope/parlance repo. `ogImage` and
+  // markdown is pushed from the private Orbitope/parlance-core repo. `ogImage` and
   // `ogImageAlt` override the site-wide social card for one page — worth it for
   // a page people link to directly, not for every page.
   pages: [

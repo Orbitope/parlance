@@ -15,9 +15,9 @@ So this page is the whole feedback process. It's short because it's real.
 
 | What you have | Where it goes |
 |---|---|
-| A bug, a crash, or docs that are wrong | [Report a bug](https://github.com/Orbitope/parlance-releases/issues/new?template=bug_report.yml) |
-| A feature request, or a workflow that's awkward | [Share an idea](https://github.com/Orbitope/parlance-releases/issues/new?template=idea.yml) |
-| A question about how something works | [Open an issue](https://github.com/Orbitope/parlance-releases/issues/new/choose) — questions are welcome there, and the answer helps whoever searches next |
+| A bug, a crash, or docs that are wrong | [Report a bug](https://github.com/Orbitope/parlance/issues/new?template=bug_report.yml) |
+| A feature request, or a workflow that's awkward | [Share an idea](https://github.com/Orbitope/parlance/issues/new?template=idea.yml) |
+| A question about how something works | [Open an issue](https://github.com/Orbitope/parlance/issues/new/choose) — questions are welcome there, and the answer helps whoever searches next |
 | Something about the **format** — schemas, runtime contract, conformance vectors | [parlance-spec issues](https://github.com/Orbitope/parlance-spec/issues) — the MIT surface lives in its own repo |
 | Anything you can't say in public | [orbitopegames@gmail.com](mailto:orbitopegames@gmail.com) |
 
