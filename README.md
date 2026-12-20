@@ -11,13 +11,13 @@ and it serves at that domain's root instead (the build then emits a `CNAME`, and
 the same value must be set in Settings → Pages → Custom domain).
 
 This is a **hybrid** repository: most content is authored here normally; the
-product manual is generated output pushed from the private Parlance repo.
+product manual is generated output pushed from the private `Orbitope/parlance-core` repo.
 
 | What | Where | Edit it… |
 |---|---|---|
 | Marketing pages, tutorials, concepts, reference pages | `content/`, `templates/` | **here**, like any repo |
 | Build pipeline, styles, brand assets | `build/`, `assets/`, `site.config.mjs` | **here** |
-| Product manuals + demo build + sync manifest | `synced/` | **never here** — in the Parlance repo; the sync overwrites this directory ([details](synced/README.md)) |
+| Product manuals + demo build + sync manifest | `synced/` | **never here** — in `Orbitope/parlance-core`; the sync overwrites this directory ([details](synced/README.md)) |
 
 ## Build
 
@@ -43,7 +43,7 @@ app; re-copy it when the app's tokens change, and put site styling in
 
 ## The sync (private → public)
 
-A workflow in the Parlance repository copies `tooling/EDITOR_GUIDE.md` and
+A workflow in the `Orbitope/parlance-core` repository copies `tooling/EDITOR_GUIDE.md` and
 `tooling/SETUP_AND_MANAGEMENT.md` (plus the demo share build) into `synced/`
 byte-for-byte, stamps `synced/manifest.json` with the source commit, and
 pushes. If you edit anything under `synced/` here, the next sync overwrites

@@ -1,9 +1,9 @@
 {
-  "name": "parlance-docs",
+  "name": "parlance-site",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Build pipeline for the Parlance public site (orbitope.github.io/parlance-docs)",
+  "description": "Build pipeline for the Parlance public site (orbitope.com/parlance/)",
   "scripts": {
     "build": "node build/build.mjs",
     "serve": "node build/serve.mjs",
